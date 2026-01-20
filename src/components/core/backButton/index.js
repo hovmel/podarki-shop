@@ -9,7 +9,7 @@ import {
 } from '../../../constants';
 import backBtn from '../../../assets/images/backIcon.png';
 import {Image, Text, TouchableOpacity, View} from 'react-native';
-import AsyncStorage from '@react-native-community/async-storage';
+import AsyncStorage from '@react-native-async-storage/async-storage';
 import {globalWidth} from '../../dimensions';
 async function removeStore() {
   try {

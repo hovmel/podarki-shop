@@ -37,7 +37,7 @@ import giftIconPink from '../../../assets/images/giftIconPink.png';
 import {checkTokens, removeTokens, setTokens} from '../../../utils';
 import {useDispatch, useSelector} from 'react-redux';
 import SelectDropdown from 'react-native-select-dropdown';
-import AsyncStorage from '@react-native-community/async-storage';
+import AsyncStorage from '@react-native-async-storage/async-storage';
 import {getStatusBarHeight} from 'react-native-status-bar-height';
 import axios from 'axios';
 

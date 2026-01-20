@@ -3,7 +3,7 @@ import { styles } from './styles';
 import { Colors, FilterName, globalStyles, PromotionServicesName } from '../../../../constants';
 import { Loading, FormGoods, SwitchTogglesCustom, ArciveModal } from '../../../../components';
 import { FlatList, Image, Platform, StatusBar, Text, TouchableOpacity, View } from 'react-native';
-import AsyncStorage from '@react-native-community/async-storage';
+import AsyncStorage from '@react-native-async-storage/async-storage';
 import FilterIcon from '../../../../assets/images/filter.png';
 import bottomIcon from '../../../../assets/images/bottomIcon.png';
 import winIcon from '../../../../assets/images/winIcon.png';

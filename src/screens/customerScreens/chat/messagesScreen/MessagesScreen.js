@@ -31,7 +31,7 @@ import { checkTokens } from '../../../../utils';
 import io from 'socket.io-client';
 import { useDispatch, useSelector } from 'react-redux';
 import ImageView from 'react-native-image-viewing';
-import AsyncStorage from "@react-native-community/async-storage";
+import AsyncStorage from "@react-native-async-storage/async-storage";
 
 let socketNew = null;
 

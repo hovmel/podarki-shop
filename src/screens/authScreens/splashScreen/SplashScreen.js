@@ -19,7 +19,7 @@ import giftText from '../../../assets/images/prostoPodariImg.png';
 import {checkTokens, checkUser} from '../../../utils';
 import axiosInstance from '../../../networking/axiosInstance';
 import {useDispatch} from 'react-redux';
-import AsyncStorage from '@react-native-community/async-storage';
+import AsyncStorage from '@react-native-async-storage/async-storage';
 
 async function checkState() {
   try {

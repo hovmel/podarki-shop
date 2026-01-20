@@ -26,7 +26,7 @@ import messaging from '@react-native-firebase/messaging';
 import line from '../../../assets/images/line.png';
 import pinkMonster from '../../../assets/images/pinkMonster.png';
 import giftIconPink from '../../../assets/images/giftIconPink.png';
-import AsyncStorage from '@react-native-community/async-storage';
+import AsyncStorage from '@react-native-async-storage/async-storage';
 import {getStatusBarHeight} from 'react-native-status-bar-height';
 import axios from 'axios';
 
